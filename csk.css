@@ -1,0 +1,20 @@
+img{
+    float: left;
+}
+body{
+    background-color: yellow;
+}
+p{
+    font-size: larger;
+}
+.k{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.k div{
+    width: 200px;
+    color:black;
+    margin: 10px;
+    
+}

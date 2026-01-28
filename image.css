@@ -1,0 +1,324 @@
+
+.k{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  justify-items: center;
+  margin-top: 30px;
+  background-color: yellow;
+}
+
+
+.b{ grid-column: 1;
+padding-top: 10px; }
+.c{ grid-column: 3;
+padding-top: 10px; }
+.a{ grid-column: 2; }
+.d{ grid-column: 1; }
+.e{ grid-column: 3; }
+
+.s{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  justify-items: center;
+  margin-top: 30px;
+  background-color:blue;
+}
+
+
+.f{ grid-column: 1;
+padding-top: 10px;  }
+.g{ grid-column: 3;
+padding-top: 10px;  }
+.h{ grid-column: 2; }
+.i{ grid-column: 1; }
+.j{ grid-column: 3; }
+
+.q{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  justify-items: center;
+  margin-top: 30px;
+  background-color:red;
+}
+
+
+.l{ grid-column: 1;
+padding-top: 10px;  }
+.m{ grid-column: 3;
+padding-top: 10px;  }
+.n{ grid-column: 2; }
+.o{ grid-column: 1; }
+.p{ grid-column: 3; }
+
+.r{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  justify-items: center;
+  margin-top: 30px;
+  background-color:blue;
+}
+
+
+.t{ grid-column: 1; 
+padding-top: 10px; }
+.u{ grid-column: 3;
+padding-top: 10px;  }
+.v{ grid-column: 2; }
+.w{ grid-column: 1; }
+.x{ grid-column: 3; }
+
+.y{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  justify-items: center;
+  margin-top: 30px;
+  background-color:skyblue;
+}
+
+
+.z{ grid-column: 1;
+padding-top: 10px;  }
+.aa{ grid-column: 3;
+  padding-top: 10px; }
+.bb{ grid-column: 2; }
+.cc{ grid-column: 1; }
+.dd{ grid-column: 3; }
+
+.ee{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  justify-items: center;
+  margin-top: 30px;
+  background-color:rgb(6, 6, 167);
+}
+
+
+.ff{ grid-column: 1;
+padding-top: 10px;  }
+.gg{ grid-column: 3;
+padding-top: 10px;  }
+.hh{ grid-column: 2; }
+.ii{ grid-column: 1; }
+.jj{ grid-column: 3; }
+
+.kk{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  justify-items: center;
+  margin-top: 30px;
+  background-color:rgb(248, 142, 4);
+}
+
+
+.ai{ grid-column: 1; 
+padding-top: 10px; }
+.ll{ grid-column: 3;
+padding-top: 10px;  }
+.mm{ grid-column: 2; }
+.nn{ grid-column: 1; }
+.oo{ grid-column: 3; }
+
+.pp{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  justify-items: center;
+  margin-top: 30px;
+  background-color:rgb(100, 14, 170);
+}
+
+
+.qq{ grid-column: 1; }
+.rr{ grid-column: 3; }
+.ss{ grid-column: 2; }
+.tt{ grid-column: 1; }
+.uu{ grid-column: 3; }
+
+.vv{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  justify-items: center;
+  margin-top: 30px;
+  background-color:rgb(253, 79, 137);
+}
+
+
+.xx{ grid-column: 1; 
+padding-top: 10px; }
+.yy{ grid-column: 3;
+padding-top: 10px;  }
+.zz{ grid-column: 2; }
+.ab{ grid-column: 1; }
+.ac{ grid-column: 3; }
+
+
+.ad{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  justify-items: center;
+  margin-top: 30px;
+  background-color:rgb(240, 20, 20);
+}
+
+
+.aj{ grid-column: 1;
+ 
+padding-top: 10px; }
+.ae{ grid-column: 3;
+padding-top: 10px;  }
+.af{ grid-column: 2; }
+
+.ag{ grid-column: 1; }
+.ah{ grid-column: 3; }
+
+.B{
+  padding-left:10%;
+}
+.C{
+  padding-left: 15%;
+}
+.A{
+  padding-left: 30%;
+}
+.D{
+  padding-left: 15%;
+}
+.F{
+  padding-left: 12%;
+}
+.G{
+  padding-left: 25%;
+}
+.I{
+  padding-left: 12%;
+
+}
+.J{
+  padding-left: 15%;
+}
+.L{
+  padding-left: 20%;
+}
+.M{
+  padding-left: 20%;
+}
+.N{
+  padding-left: 12%;
+}
+.O{
+  padding-left: 10%;
+}
+.P{
+  padding-left: 10%;
+}
+.T{
+  padding-left: 10%;
+}
+.U{
+  padding-left: 25%;
+}
+.V{
+  padding-left: 22%;
+}
+.W{
+  padding-left: 12%;
+}
+.X{
+  padding-left: 10%;
+}
+.Z{
+  padding-left: 5%;
+}
+.AA{
+  padding-left: 15%;
+}
+.BB{
+  padding-left: 20%;
+}
+.CC{
+  padding-left: 10%;
+}
+.DD{
+  padding-left: 10%;
+}
+.FF{
+  padding-left: 15%;
+}
+.GG{
+  padding-left: 15%;
+}
+.HH{
+  padding-left: 22%;
+}
+.II{
+  padding-left: 15%;
+}
+.JJ{
+  padding-left: 18%;
+}
+.AI{
+  padding-left: 13%;
+}
+.LL{
+  padding-left: 23%;
+}
+.MM{
+  padding-left: 19%;
+}
+.NN{
+  padding-left: 15%;
+}
+.QQ{
+  padding-left:14% ;
+}
+.RR{
+  padding-left: 20%;
+}
+.SS{
+  padding-left: 20%;
+}
+.TT{
+  padding-left: 20%;
+}
+.UU{
+  padding-left: 17%;
+}
+.XX{
+  padding-left: 15%;
+}
+.YY{
+  padding-left: 18%;
+}
+.ZZ{
+  padding-left: 2%;
+}
+.AB{
+  padding-left: 6%;
+}
+.AC{
+  padding-left: 10%;
+}
+.AJ{
+  padding-left: 10%;
+}
+.AE{
+  padding-left: 10%;
+}
+.AF{
+  padding-left: 10%;
+}
+.AG{
+  padding-left: 10%;
+}
+.AH{
+  padding-left: 16%;
+}

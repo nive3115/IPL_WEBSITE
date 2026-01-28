@@ -1,0 +1,10 @@
+img{
+    float: left;
+}
+body{
+    background-color: rgb(28, 4, 51);
+    color: white;
+}
+p{
+    font-size: larger;
+}
