@@ -135,8 +135,10 @@ padding-top: 10px;  }
 }
 
 
-.qq{ grid-column: 1; }
-.rr{ grid-column: 3; }
+.qq{ grid-column: 1;
+padding-top: 10px; }
+.rr{ grid-column: 3;
+padding-top: 10px; }
 .ss{ grid-column: 2; }
 .tt{ grid-column: 1; }
 .uu{ grid-column: 3; }
